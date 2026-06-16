@@ -1,0 +1,20 @@
+node_modules/
+*/dist/
+dist/
+.env
+.env.*
+npm-debug.log*
+*.local
+
+# Screenshots (root-level only, not client/public/)
+/*.png
+
+# Planning docs
+todo.md
+todo2.md
+stream optimize.md
+system design.md
+
+# Original logo asset (not used in app)
+ST LOGO.png
+logo/
